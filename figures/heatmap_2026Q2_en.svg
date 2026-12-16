@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="SF Mono, Menlo, Consolas, monospace">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#161c24" stroke-width="1"/></pattern></defs>
+<rect width="1080" height="1350" fill="#0b0e13"/>
+<rect width="1080" height="1350" fill="url(#grid)"/>
+<rect x="70" y="62" width="10" height="10" fill="#56d4dd"/>
+<text x="92" y="73" font-size="24" fill="#56d4dd" text-anchor="start">QUANT OVERLAP / SEC 13F / 2026-Q2</text>
+<text x="70" y="160" font-size="54" fill="#e6edf3" text-anchor="start" font-weight="700">How similar are the</text>
+<text x="70" y="225" font-size="54" fill="#e6edf3" text-anchor="start" font-weight="700">largest quant funds?</text>
+<text x="70" y="295" font-size="30" fill="#e6edf3" text-anchor="start">Cosine similarity, 30 June 2026</text>
+<text x="70" y="345" font-size="28" fill="#8b949e" text-anchor="start">1 = same stocks, same proportions</text>
+<text x="70" y="385" font-size="28" fill="#8b949e" text-anchor="start">0 = no stock in common</text>
+<text x="268" y="540.0" font-size="28" fill="#e6edf3" text-anchor="end">D. E. Shaw</text>
+<rect x="292" y="432" width="196" height="196" rx="2" fill="#9ec5f4"/>
+<text x="390.0" y="547.0" font-size="50" fill="#0b0e13" text-anchor="middle" font-weight="700">0.69</text>
+<text x="268" y="740.0" font-size="28" fill="#e6edf3" text-anchor="end">Renaissance</text>
+<rect x="292" y="632" width="196" height="196" rx="2" fill="#3987e5"/>
+<text x="390.0" y="747.0" font-size="50" fill="#ffffff" text-anchor="middle" font-weight="700">0.56</text>
+<rect x="492" y="632" width="196" height="196" rx="2" fill="#6da7ec"/>
+<text x="590.0" y="747.0" font-size="50" fill="#0b0e13" text-anchor="middle" font-weight="700">0.63</text>
+<text x="268" y="940.0" font-size="28" fill="#e6edf3" text-anchor="end">Two Sigma</text>
+<rect x="292" y="832" width="196" height="196" rx="2" fill="#5598e7"/>
+<text x="390.0" y="947.0" font-size="50" fill="#0b0e13" text-anchor="middle" font-weight="700">0.60</text>
+<rect x="492" y="832" width="196" height="196" rx="2" fill="#5598e7"/>
+<text x="590.0" y="947.0" font-size="50" fill="#0b0e13" text-anchor="middle" font-weight="700">0.59</text>
+<rect x="692" y="832" width="196" height="196" rx="2" fill="#1c5cab"/>
+<text x="790.0" y="947.0" font-size="50" fill="#ffffff" text-anchor="middle" font-weight="700">0.46</text>
+<text x="390.0" y="1075" font-size="26" fill="#e6edf3" text-anchor="middle">AQR</text>
+<text x="590.0" y="1075" font-size="26" fill="#e6edf3" text-anchor="middle">D. E. Shaw</text>
+<text x="790.0" y="1075" font-size="26" fill="#e6edf3" text-anchor="middle">Renaissance</text>
+<text x="530" y="500" font-size="64" fill="#56d4dd" text-anchor="start" font-weight="700">37–47%</text>
+<text x="530" y="548" font-size="28" fill="#8b949e" text-anchor="start">of the portfolio held</text>
+<text x="530" y="586" font-size="28" fill="#8b949e" text-anchor="start">in common, every pair</text>
+<rect x="290" y="1105" width="44" height="20" fill="#104281"/>
+<rect x="336" y="1105" width="44" height="20" fill="#184f95"/>
+<rect x="382" y="1105" width="44" height="20" fill="#1c5cab"/>
+<rect x="428" y="1105" width="44" height="20" fill="#256abf"/>
+<rect x="474" y="1105" width="44" height="20" fill="#2a78d6"/>
+<rect x="520" y="1105" width="44" height="20" fill="#3987e5"/>
+<rect x="566" y="1105" width="44" height="20" fill="#5598e7"/>
+<rect x="612" y="1105" width="44" height="20" fill="#6da7ec"/>
+<rect x="658" y="1105" width="44" height="20" fill="#86b6ef"/>
+<rect x="704" y="1105" width="44" height="20" fill="#9ec5f4"/>
+<rect x="750" y="1105" width="44" height="20" fill="#b7d3f6"/>
+<rect x="796" y="1105" width="44" height="20" fill="#cde2fb"/>
+<text x="290" y="1155" font-size="24" fill="#8b949e" text-anchor="start">0.40 less similar</text>
+<text x="840" y="1155" font-size="24" fill="#8b949e" text-anchor="end">more similar 0.75</text>
+<text x="70" y="1215" font-size="26" fill="#8b949e" text-anchor="start">Source: SEC Form 13F. ETFs excluded,</text>
+<text x="70" y="1253" font-size="26" fill="#8b949e" text-anchor="start">share classes merged by company.</text>
+<text x="1010" y="1310" font-size="26" fill="#e6edf3" text-anchor="end">Christian Negri · Quant Overlap</text>
+</svg>

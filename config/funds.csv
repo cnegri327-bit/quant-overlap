@@ -1,0 +1,72 @@
+group,cik,name,included,reason
+Renaissance Technologies,0001037389,RENAISSANCE TECHNOLOGIES LLC,yes,Holdings report
+Two Sigma,0001179392,"TWO SIGMA INVESTMENTS, LP",yes,Holdings report; also reports the holdings of 13 Two Sigma funds that file notices
+Two Sigma,0001478735,"TWO SIGMA ADVISERS, LP",yes,Investment adviser; in Q2 2026 only one placeholder row with zero value
+Two Sigma,0001450144,"TWO SIGMA SECURITIES, LLC",no,"Market maker (broker-dealer): holdings are trading inventory, not investment decisions"
+Two Sigma,0001280134,"TWO SIGMA EQUITY PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001316047,"TWO SIGMA SPECTRUM PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001453226,"TWO SIGMA HORIZON PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001559804,"Two Sigma Active Extension U.S. Small Cap Equity Fund, LP",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001569731,"TWO SIGMA ACTIVE EXTENSION U.S. ALL CAP EQUITY PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001569734,"TWO SIGMA ABSOLUTE RETURN PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001600096,"Two Sigma Futures Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001630305,"Two Sigma World Core Fund, LP",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001667002,"Two Sigma Equity Risk Premia Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001802995,"Two Sigma Equity Spectrum Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001965593,"Two Sigma Navigator Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001965609,"Two Sigma Blazar Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0002113461,"Two Sigma Venus Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001878979,"Two Sigma Ventures, LP",yes,"Holdings report, 31 Dec 2021 to 30 Sep 2022 only: 1 to 3 venture holdings per quarter"
+Two Sigma,0001623773,"Two Sigma Ventures II, LLC",no,"Notice: holdings reported by Two Sigma Ventures, LP"
+Two Sigma,0001667003,"Two Sigma Discovery Portfolio, LLC",no,"Notice (filed as Two Sigma Options Portfolio until 2022): holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001455311,"Two Sigma Jupiter Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA INVESTMENTS, LP"
+Two Sigma,0001569813,"TWO SIGMA CONSTELLATION PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001569887,"TWO SIGMA INTERNATIONAL CORE PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001569858,"TWO SIGMA U.S. EQUITY VARIABLE EXPOSURE PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001569836,"TWO SIGMA U.S. LARGE CAP CORE EQUITY PORTFOLIO, LLC",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001634034,"Two Sigma Macro Portfolio, LLC",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001507209,"Two Sigma U.S. All Cap Core Equity Fund, LP",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+Two Sigma,0001488779,"Two Sigma U.S. Small Cap Core Equity Fund, LP",no,"Notice: holdings reported by TWO SIGMA ADVISERS, LP"
+D. E. Shaw,0001009207,"D. E. Shaw & Co., Inc.",yes,Holdings report; also reports the holdings of 6 D. E. Shaw entities that file notices
+D. E. Shaw,0001009268,"D. E. SHAW & CO, L.P.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0001335794,"D. E. Shaw Investment Management, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0001518837,"D. E. Shaw Heliant Adviser, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0001569653,"D. E. Shaw Adviser II, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0002111384,"D. E. Shaw Composite Adviser, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0002111385,"D. E. Shaw Multi-Asset Adviser, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+D. E. Shaw,0001599349,"D. E. Shaw Adviser, L.L.C.",no,"Notice: holdings reported by D. E. Shaw & Co., Inc."
+AQR,0001167557,AQR CAPITAL MANAGEMENT LLC,yes,Combination report; the rest of its holdings is reported by AQR Arbitrage
+AQR,0001167456,AQR Arbitrage LLC,yes,"Holdings report; reports part of the holdings of AQR Capital Management. Filed as CNH Partners LLC until 2014, with notices reported by AQR Capital Management until 31 Dec 2014"
+AQR,0001633376,"AQR Capital Management Holdings, LLC",no,Notice: holdings reported by AQR Capital Management and AQR Arbitrage
+Vanguard,0000102909,VANGUARD GROUP INC,yes,"Holdings report until 31 Dec 2025 (combination report from 31 Dec 2021); from 31 Mar 2026 a notice, holdings reported by 10 Vanguard entities"
+Vanguard,0000933478,VANGUARD FIDUCIARY TRUST CO,yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0000947529,VANGUARD ADVISERS INC,yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0001550100,"Vanguard Investments Australia, Ltd.",yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0001680208,"VANGUARD ASSET MANAGEMENT, Ltd",yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0001811242,"Vanguard Global Advisers, LLC",yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0001984256,Vanguard National Trust Co,yes,"Holdings report from 31 Mar 2026; until 31 Dec 2025 a notice, holdings reported by VANGUARD GROUP INC"
+Vanguard,0002100119,VANGUARD CAPITAL MANAGEMENT LLC,yes,Holdings report from 31 Mar 2026 (new entity)
+Vanguard,0002100121,VANGUARD PORTFOLIO MANAGEMENT LLC,yes,Holdings report from 31 Mar 2026 (new entity)
+Vanguard,0000217448,VANGUARD MARKETING CORPORATION,yes,"Holdings report from 31 Mar 2026: a single Vanguard ETF, removed by the ETF rule"
+Vanguard,0001767306,"Vanguard Personalized Indexing Management, LLC",yes,"Holdings report; reports part of the holdings of VANGUARD GROUP INC from 31 Dec 2021. Filed as JustInvest LLC until 31 Dec 2021; before joining Vanguard it held at most 0.03% of the group's value"
+Vanguard,0001730578,VANGUARD CAPITAL WEALTH ADVISORS,no,"Not part of Vanguard: adviser in Denver, never named by a Vanguard entity and naming none"
+Citadel,0001423053,CITADEL ADVISORS LLC,yes,"Holdings report; the rows shared with Citadel Securities GP LLC (market maker, from 30 Jun 2018) are removed"
+Citadel,0001734830,Ashler Capital LLC,yes,"Holdings report, 31 Mar 2018 to 31 Dec 2018 only; reports part of the holdings of CITADEL ADVISORS LLC"
+Citadel,0001576996,CITADEL ADVISORS II LLC,no,Notice: holdings reported by CITADEL ADVISORS LLC
+Citadel,0001721695,CITADEL SECURITIES GP LLC,no,"Market maker (broker-dealer): holdings are trading inventory, not investment decisions"
+Citadel,0001811907,"CITADEL INVESTMENT ADVISORY, INC.",no,"Not part of Citadel: adviser in Chesterland, Ohio, never named by a Citadel entity and naming none"
+Millennium,0001273087,MILLENNIUM MANAGEMENT LLC,yes,Combination report; part of its holdings is reported by WorldQuant Millennium and until 2015 by four Millennium entities
+Millennium,0001426822,DECADE CAPITAL MANAGEMENT LLC,yes,"Holdings report, 30 Jun 2013 to 30 Sep 2015 only; reports part of the holdings of MILLENNIUM MANAGEMENT LLC"
+Millennium,0001426823,CATAPULT CAPITAL MANAGEMENT LLC,yes,"Holdings report, 30 Jun 2013 to 30 Sep 2015 only; reports part of the holdings of MILLENNIUM MANAGEMENT LLC"
+Millennium,0001484068,GREEN ARROW CAPITAL MANAGEMENT LLC,yes,"Holdings report, 30 Jun 2013 to 30 Sep 2015 only; reports part of the holdings of MILLENNIUM MANAGEMENT LLC"
+Millennium,0001590935,BLUE ARROW CAPITAL MANAGEMENT LLC,yes,"Holdings report, 31 Dec 2013 to 30 Sep 2015 only; reports part of the holdings of MILLENNIUM MANAGEMENT LLC"
+Millennium,0001745981,WORLDQUANT MILLENNIUM ADVISORS LLC,no,"Joint venture with WorldQuant, a quantitative manager: left out of the non-quant control group (2% to 9.5% of the group's value). Filed as WorldQuant Millennium Quantitative Strategies until 2019"
+Millennium,0001426818,MILLENNIUM GLOBAL ESTATE GP LLC,no,Notice: holdings reported by MILLENNIUM MANAGEMENT LLC
+Millennium,0001426821,MILLENNIUM INTERNATIONAL MANAGEMENT LP,no,Notice: holdings reported by MILLENNIUM MANAGEMENT LLC and its entities
+Millennium,0001599955,"MILLENNIUM TVP MANAGEMENT CO., LLC",no,"Not part of Millennium Management: never named by a Millennium entity and naming none"
+Millennium,0001056519,MARQUE MILLENNIUM CAPITAL MANAGEMENT LCC,no,"Not part of Millennium Management: never named by a Millennium entity and naming none"
+Millennium,0002097025,"MILLENNIUM CAPITAL ADVISORS, LLC",no,"Not part of Millennium Management: adviser in Little Rock, never named by a Millennium entity and naming none"
+Millennium,0001277890,NANO CAP NEW MILLENNIUM GROWTH FUND L P,no,"Not part of Millennium Management: never named by a Millennium entity and naming none"
+Millennium,0001909654,NEW MILLENNIUM GROUP LLC,no,"Not part of Millennium Management: never named by a Millennium entity and naming none"
+Balyasny,0001218710,BALYASNY ASSET MANAGEMENT L.P.,yes,"Holdings report (combination report from 31 Mar 2025); filed as Balyasny Asset Management LLC until 2022"
+Balyasny,0002054122,Longaeva Partners L.P.,yes,"Holdings report from 31 Mar 2025; reports part of the holdings of BALYASNY ASSET MANAGEMENT L.P."

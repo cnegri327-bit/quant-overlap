@@ -1,0 +1,7 @@
+group_a,group_b,cosine,overlap
+AQR,D. E. Shaw,0.6947,0.467
+AQR,Renaissance Technologies,0.5574,0.3726
+AQR,Two Sigma,0.596,0.4381
+D. E. Shaw,Renaissance Technologies,0.6342,0.3832
+D. E. Shaw,Two Sigma,0.5945,0.445
+Renaissance Technologies,Two Sigma,0.4619,0.3715

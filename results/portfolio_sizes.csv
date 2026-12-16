@@ -1,0 +1,217 @@
+period,group,companies
+2013-06-30,AQR,2166
+2013-06-30,D. E. Shaw,2286
+2013-06-30,Renaissance Technologies,2720
+2013-06-30,Two Sigma,2093
+2013-09-30,AQR,2325
+2013-09-30,D. E. Shaw,2311
+2013-09-30,Renaissance Technologies,2744
+2013-09-30,Two Sigma,2001
+2013-12-31,AQR,2410
+2013-12-31,D. E. Shaw,2391
+2013-12-31,Renaissance Technologies,2778
+2013-12-31,Two Sigma,2292
+2014-03-31,AQR,2406
+2014-03-31,D. E. Shaw,2240
+2014-03-31,Renaissance Technologies,2751
+2014-03-31,Two Sigma,2137
+2014-06-30,AQR,2379
+2014-06-30,D. E. Shaw,2271
+2014-06-30,Renaissance Technologies,2726
+2014-06-30,Two Sigma,2330
+2014-09-30,AQR,2373
+2014-09-30,D. E. Shaw,2296
+2014-09-30,Renaissance Technologies,2727
+2014-09-30,Two Sigma,2002
+2014-12-31,AQR,2376
+2014-12-31,D. E. Shaw,2401
+2014-12-31,Renaissance Technologies,2907
+2014-12-31,Two Sigma,2473
+2015-03-31,AQR,2377
+2015-03-31,D. E. Shaw,2441
+2015-03-31,Renaissance Technologies,3104
+2015-03-31,Two Sigma,2236
+2015-06-30,AQR,2429
+2015-06-30,D. E. Shaw,2545
+2015-06-30,Renaissance Technologies,3161
+2015-06-30,Two Sigma,2297
+2015-09-30,AQR,2399
+2015-09-30,D. E. Shaw,2469
+2015-09-30,Renaissance Technologies,3094
+2015-09-30,Two Sigma,2026
+2015-12-31,AQR,2460
+2015-12-31,D. E. Shaw,2537
+2015-12-31,Renaissance Technologies,3224
+2015-12-31,Two Sigma,2251
+2016-03-31,AQR,2405
+2016-03-31,D. E. Shaw,2488
+2016-03-31,Renaissance Technologies,3308
+2016-03-31,Two Sigma,2368
+2016-06-30,AQR,2341
+2016-06-30,D. E. Shaw,2431
+2016-06-30,Renaissance Technologies,3261
+2016-06-30,Two Sigma,2326
+2016-09-30,AQR,2373
+2016-09-30,D. E. Shaw,2380
+2016-09-30,Renaissance Technologies,3255
+2016-09-30,Two Sigma,2417
+2016-12-31,AQR,2335
+2016-12-31,D. E. Shaw,2375
+2016-12-31,Renaissance Technologies,3181
+2016-12-31,Two Sigma,2509
+2017-03-31,AQR,2276
+2017-03-31,D. E. Shaw,2302
+2017-03-31,Renaissance Technologies,3136
+2017-03-31,Two Sigma,2535
+2017-06-30,AQR,2286
+2017-06-30,D. E. Shaw,2289
+2017-06-30,Renaissance Technologies,3122
+2017-06-30,Two Sigma,2483
+2017-09-30,AQR,2334
+2017-09-30,D. E. Shaw,2365
+2017-09-30,Renaissance Technologies,3129
+2017-09-30,Two Sigma,2400
+2017-12-31,AQR,2367
+2017-12-31,D. E. Shaw,2394
+2017-12-31,Renaissance Technologies,3124
+2017-12-31,Two Sigma,2553
+2018-03-31,AQR,2387
+2018-03-31,D. E. Shaw,2366
+2018-03-31,Renaissance Technologies,3097
+2018-03-31,Two Sigma,2515
+2018-06-30,AQR,2507
+2018-06-30,D. E. Shaw,2442
+2018-06-30,Renaissance Technologies,2998
+2018-06-30,Two Sigma,3368
+2018-09-30,AQR,2473
+2018-09-30,D. E. Shaw,2396
+2018-09-30,Renaissance Technologies,3125
+2018-09-30,Two Sigma,2499
+2018-12-31,AQR,2486
+2018-12-31,D. E. Shaw,2452
+2018-12-31,Renaissance Technologies,3144
+2018-12-31,Two Sigma,2656
+2019-03-31,AQR,2412
+2019-03-31,D. E. Shaw,2422
+2019-03-31,Renaissance Technologies,3211
+2019-03-31,Two Sigma,2555
+2019-06-30,AQR,2291
+2019-06-30,D. E. Shaw,2479
+2019-06-30,Renaissance Technologies,3261
+2019-06-30,Two Sigma,2570
+2019-09-30,AQR,2302
+2019-09-30,D. E. Shaw,2419
+2019-09-30,Renaissance Technologies,3197
+2019-09-30,Two Sigma,2475
+2019-12-31,AQR,2306
+2019-12-31,D. E. Shaw,2504
+2019-12-31,Renaissance Technologies,3228
+2019-12-31,Two Sigma,2642
+2020-03-31,AQR,2325
+2020-03-31,D. E. Shaw,2483
+2020-03-31,Renaissance Technologies,3193
+2020-03-31,Two Sigma,2635
+2020-06-30,AQR,2373
+2020-06-30,D. E. Shaw,2442
+2020-06-30,Renaissance Technologies,3136
+2020-06-30,Two Sigma,2717
+2020-09-30,AQR,2488
+2020-09-30,D. E. Shaw,2374
+2020-09-30,Renaissance Technologies,3066
+2020-09-30,Two Sigma,2591
+2020-12-31,AQR,2601
+2020-12-31,D. E. Shaw,2504
+2020-12-31,Renaissance Technologies,3074
+2020-12-31,Two Sigma,2645
+2021-03-31,AQR,2817
+2021-03-31,D. E. Shaw,2686
+2021-03-31,Renaissance Technologies,2996
+2021-03-31,Two Sigma,2842
+2021-06-30,AQR,2815
+2021-06-30,D. E. Shaw,3006
+2021-06-30,Renaissance Technologies,3128
+2021-06-30,Two Sigma,2811
+2021-09-30,AQR,2838
+2021-09-30,D. E. Shaw,3156
+2021-09-30,Renaissance Technologies,3085
+2021-09-30,Two Sigma,2906
+2021-12-31,AQR,2895
+2021-12-31,D. E. Shaw,3422
+2021-12-31,Renaissance Technologies,3480
+2021-12-31,Two Sigma,3080
+2022-03-31,AQR,2976
+2022-03-31,D. E. Shaw,3557
+2022-03-31,Renaissance Technologies,3718
+2022-03-31,Two Sigma,3112
+2022-06-30,AQR,2973
+2022-06-30,D. E. Shaw,3441
+2022-06-30,Renaissance Technologies,3809
+2022-06-30,Two Sigma,3012
+2022-09-30,AQR,2958
+2022-09-30,D. E. Shaw,3257
+2022-09-30,Renaissance Technologies,3658
+2022-09-30,Two Sigma,2976
+2022-12-31,AQR,2883
+2022-12-31,D. E. Shaw,3097
+2022-12-31,Renaissance Technologies,3701
+2022-12-31,Two Sigma,3090
+2023-03-31,AQR,2769
+2023-03-31,D. E. Shaw,2896
+2023-03-31,Renaissance Technologies,3622
+2023-03-31,Two Sigma,3163
+2023-06-30,AQR,2722
+2023-06-30,D. E. Shaw,2795
+2023-06-30,Renaissance Technologies,3479
+2023-06-30,Two Sigma,3067
+2023-09-30,AQR,2786
+2023-09-30,D. E. Shaw,2779
+2023-09-30,Renaissance Technologies,3301
+2023-09-30,Two Sigma,2950
+2023-12-31,AQR,2701
+2023-12-31,D. E. Shaw,2727
+2023-12-31,Renaissance Technologies,3281
+2023-12-31,Two Sigma,3091
+2024-03-31,AQR,2676
+2024-03-31,D. E. Shaw,2664
+2024-03-31,Renaissance Technologies,3249
+2024-03-31,Two Sigma,3034
+2024-06-30,AQR,2780
+2024-06-30,D. E. Shaw,2710
+2024-06-30,Renaissance Technologies,3088
+2024-06-30,Two Sigma,3008
+2024-09-30,AQR,2795
+2024-09-30,D. E. Shaw,2662
+2024-09-30,Renaissance Technologies,3121
+2024-09-30,Two Sigma,3014
+2024-12-31,AQR,2789
+2024-12-31,D. E. Shaw,2549
+2024-12-31,Renaissance Technologies,3121
+2024-12-31,Two Sigma,3093
+2025-03-31,AQR,2987
+2025-03-31,D. E. Shaw,2591
+2025-03-31,Renaissance Technologies,3050
+2025-03-31,Two Sigma,3073
+2025-06-30,AQR,3096
+2025-06-30,D. E. Shaw,2611
+2025-06-30,Renaissance Technologies,3102
+2025-06-30,Two Sigma,3085
+2025-09-30,AQR,3170
+2025-09-30,D. E. Shaw,2679
+2025-09-30,Renaissance Technologies,3056
+2025-09-30,Two Sigma,3270
+2025-12-31,AQR,3228
+2025-12-31,D. E. Shaw,2744
+2025-12-31,Renaissance Technologies,2858
+2025-12-31,Two Sigma,3346
+2026-03-31,AQR,3373
+2026-03-31,D. E. Shaw,2786
+2026-03-31,Renaissance Technologies,2914
+2026-03-31,Two Sigma,3314
+2026-06-30,AQR,3482
+2026-06-30,D. E. Shaw,2919
+2026-06-30,Renaissance Technologies,2816
+2026-06-30,Two Sigma,3497
+2026-09-30,AQR,3602
+2026-09-30,D. E. Shaw,2980
+2026-09-30,Renaissance Technologies,2826
+2026-09-30,Two Sigma,3490
